@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SALAZAR AI HORROR</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  text-align: center;
+  padding: 35px 15px;
+  background: linear-gradient(145deg,#260000,#090909 70%);
+  border-bottom: 1px solid #8b1010;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 900;
+  color: #ff2929;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #aaa;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+main {
+  width: 92%;
+  max-width: 750px;
+  margin: 25px auto;
+}
+
+.card {
+  background: #141414;
+  border: 1px solid #393939;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #ff3434;
+  margin-bottom: 18px;
+  font-size: 20px;
+}
+
+label {
+  display: block;
+  margin: 15px 0 8px;
+  color: #ddd;
+}
+
+input, select, textarea {
+  width: 100%;
+  background: #090909;
+  border: 1px solid #555;
+  border-radius: 8px;
+  padding: 13px;
+  color: white;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 15px;
+  background: #c31313;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:active {
+  background: #850000;
+}
+
+.secondary {
+  background: #303030;
+}
+
+#resultado {
+  white-space: pre-wrap;
+  line-height: 1.7;
+  color: #ddd;
+  font-size: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #666;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">👁 SALAZAR AI HORROR</div>
+  <p>Historias que harán volar tu imaginación</p>
+  <p>GENERADOR DE HISTORIAS DE TERROR</p>
+</header>
+
+<main>
+
+<section class="card">
+  <h2>🎬 Crear nueva historia</h2>
+
+  <label>Nombre de la historia</label>
+  <input id="titulo" placeholder="Ej. La casa de los susurros">
+
+  <label>Tipo de terror</label>
+  <select id="tipo">
+    <option>Terror paranormal</option>
+    <option>Casas embrujadas</option>
+    <option>Historias de misterio</option>
+    <option>Suspenso psicológico</option>
+    <option>Leyendas urbanas</option>
+    <option>Criaturas misteriosas</option>
+  </select>
+
+  <label>¿De qué tratará la historia?</label>
+  <textarea id="idea" placeholder="Describe tu idea..."></textarea>
+
+  <label>Duración deseada</label>
+  <select id="duracion">
+    <option>10 minutos</option>
+    <option>20 minutos</option>
+    <option>30 minutos</option>
+    <option>60 minutos</option>
+  </select>
+
+  <button onclick="generar()">👻 GENERAR HISTORIA</button>
+</section>
+
+<section class="card">
+  <h2>📖 Tu historia</h2>
+  <div id="resultado">
+    Aquí aparecerá tu historia...
+  </div>
+  <button class="secondary" onclick="copiar()">
+    📋 COPIAR HISTORIA
+  </button>
+</section>
+
+</main>
+
+<footer>
+  SALAZAR AI HORROR © 2026
+  <p>Creado para contar historias extraordinarias</p>
+</footer>
+
+<script>
+function generar() {
+  const titulo =
+    document.getElementById("titulo").value ||
+    "La noche sin final";
+
+  const tipo = document.getElementById("tipo").value;
+
+  const idea =
+    document.getElementById("idea").value ||
+    "Una misteriosa casa abandonada";
+
+  const duracion =
+    document.getElementById("duracion").value;
+
+  const historia = `
+${titulo.toUpperCase()}
+
+GÉNERO: ${tipo}
+DURACIÓN OBJETIVO: ${duracion}
+
+INTRODUCCIÓN
+
+Nadie en aquel pueblo quería hablar de lo que sucedía después de medianoche. Las calles quedaban vacías y las luces de las casas se apagaban mucho antes de lo habitual.
+
+Todo comenzó cuando un joven decidió investigar ${idea}.
+
+Al principio pensó que solamente encontraría una historia inventada. Sin embargo, aquella noche descubriría algo que cambiaría su vida para siempre.
+
+EL MISTERIO
+
+El reloj marcaba las doce cuando escuchó un ruido detrás de la puerta. No había nadie en el pasillo.
+
+Intentó convencerse de que solamente era el viento, pero entonces escuchó tres golpes.
+
+Toc. Toc. Toc.
+
+Una voz desconocida pronunció su nombre.
+
+El joven retrocedió lentamente. No había contado a nadie que estaría allí aquella noche.
+
+EL DESCUBRIMIENTO
+
+Con mucho cuidado comenzó a investigar el lugar. Encontró fotografías antiguas, cartas y un diario que parecía haber sido escrito muchos años atrás.
+
+En sus páginas se repetía una advertencia:
+
+"Nunca respondas cuando escuches tu nombre después de medianoche".
+
+Entonces comprendió que no estaba solo.
+
+EL MOMENTO MÁS EXTRAÑO
+
+Las luces comenzaron a parpadear. Su teléfono perdió la señal y el reloj se detuvo.
+
+Desde el fondo de la habitación apareció una sombra.
+
+No podía distinguir su rostro, pero sabía que aquella presencia lo estaba observando.
+
+Intentó salir, aunque la puerta ya no estaba donde la había visto unos segundos antes.
+
+FINAL
+
+Cuando finalmente amaneció, el lugar parecía completamente normal.
+
+Los vecinos encontraron el diario abierto sobre una mesa.
+
+La última página tenía una frase escrita con tinta fresca:
+
+"Gracias por venir. Ahora alguien más tendrá que ocupar tu lugar".
+
+Y desde aquella noche, cada medianoche, tres golpes vuelven a escucharse en la puerta.
+
+FIN.
+ 
+--- FIN DE LA HISTORIA ---
+`;
+
+  document.getElementById("resultado").textContent =
+    historia;
+
+  document.getElementById("resultado").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function copiar() {
+  const texto =
+    document.getElementById("resultado").innerText;
+
+  if (texto === "Aquí aparecerá tu historia...") {
+    alert("Primero genera una historia.");
+    return;
+  }
+
+  navigator.clipboard.writeText(texto)
+    .then(() => alert("¡Historia copiada!"))
+    .catch(() => alert("No se pudo copiar. Selecciona el texto manualmente."));
+}
+</script>
+
+</body>
+</html>
